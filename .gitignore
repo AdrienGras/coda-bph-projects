@@ -1,0 +1,5 @@
+tests/
+.idea/
+.vscode/
+*.log
+docker-compose.override.yml
