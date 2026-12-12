@@ -46,3 +46,13 @@ Le dossier `004-php-lowify/` lance trois conteneurs : PHP, MySQL 8.4 et Adminer.
 Pour repartir d'une base vide, supprimez les volumes : `docker compose down -v`.
 
 Un port déjà occupé sur votre machine ? La fiche « Changer les ports Docker » du site explique la marche à suivre.
+
+## Assistants IA
+
+Le dépôt contient des fichiers d'instructions lus par les assistants IA des éditeurs :
+`AGENTS.md` (la référence), et ses relais `CLAUDE.md`, `GEMINI.md` et
+`.github/copilot-instructions.md`. Ils demandent à l'assistant de se comporter en mentor :
+il vous pose des questions et vous donne des indices, jamais la solution.
+
+Vous pouvez les modifier, ce sont vos fichiers. Cela ne change rien à la règle du module :
+pas de vibecoding. Le code que vous rendez, vous devez l'avoir écrit et savoir l'expliquer.
